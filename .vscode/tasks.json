@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "compilar",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/src/MangaCafe.Identidad.API/MangaCafe.Identidad.API.csproj",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary"
+      ],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "silent" },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "publicar",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "publish",
+        "${workspaceFolder}/src/MangaCafe.Identidad.API/MangaCafe.Identidad.API.csproj",
+        "--configuration", "Release"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "limpiar",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "clean",
+        "${workspaceFolder}/src/MangaCafe.Identidad.API/MangaCafe.Identidad.API.csproj"
+      ],
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

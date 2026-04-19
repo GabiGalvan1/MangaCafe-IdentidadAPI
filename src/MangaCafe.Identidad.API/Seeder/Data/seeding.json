@@ -1,0 +1,45 @@
+{
+  "roles": [
+    {
+      "nombre": "Admin",
+      "scopes": [
+        "catalogo.leer", "catalogo.escribir", "catalogo.eliminar",
+        "pedidos.leer",   "pedidos.escribir",   "pedidos.eliminar",
+        "menu.leer",      "menu.escribir",      "menu.eliminar",
+        "pagos.leer",     "pagos.escribir",     "pagos.eliminar"
+      ]
+    },
+    {
+      "nombre": "Encargado",
+      "scopes": [
+        "catalogo.leer", "catalogo.escribir", "catalogo.eliminar",
+        "pedidos.leer",  "pedidos.escribir",
+        "menu.leer",     "menu.escribir",
+        "pagos.leer"
+      ]
+    },
+    {
+      "nombre": "Cajero",
+      "scopes": [
+        "catalogo.leer",
+        "pedidos.leer",  "pedidos.escribir", "pedidos.eliminar",
+        "pagos.leer",    "pagos.escribir"
+      ]
+    },
+    {
+      "nombre": "Mesero",
+      "scopes": [
+        "catalogo.leer",
+        "pedidos.leer",  "pedidos.escribir",
+        "menu.leer"
+      ]
+    }
+  ],
+  "usuarioAdmin": {
+    "nombreUsuario": "admin",
+    "nombreCompleto": "Administrador",
+    "email": "admin@mangacafe.local",
+    "contrasena": "Admin123!",
+    "rol": "Admin"
+  }
+}

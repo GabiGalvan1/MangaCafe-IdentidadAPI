@@ -1,0 +1,27 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## Publicación
+publish/
+
+## Variables de entorno y secretos
+appsettings.Production.json
+*.pfx
+*.p12
+
+## Logs
+*.log
+logs/
+
+## Rider / JetBrains
+.idea/
+
+## VS Code (excepto configuración del proyecto)
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json

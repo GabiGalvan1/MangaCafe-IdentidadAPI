@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{3F85EFC5-DBE1-4957-B38C-37BC5505C37B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MangaCafe.Identidad.Dominio", "src\MangaCafe.Identidad.Dominio\MangaCafe.Identidad.Dominio.csproj", "{CA17B717-3CE0-4989-960F-6116E2403D5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MangaCafe.Identidad.Aplicacion", "src\MangaCafe.Identidad.Aplicacion\MangaCafe.Identidad.Aplicacion.csproj", "{7778CD4B-49B8-4AA9-8DA1-65CF87DE1CDF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MangaCafe.Identidad.Infraestructura", "src\MangaCafe.Identidad.Infraestructura\MangaCafe.Identidad.Infraestructura.csproj", "{44BBACE4-BA60-49D6-807F-7D35D0B99E70}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MangaCafe.Identidad.API", "src\MangaCafe.Identidad.API\MangaCafe.Identidad.API.csproj", "{65A91026-32C1-42C4-9A21-F70A8407CFBC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA17B717-3CE0-4989-960F-6116E2403D5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA17B717-3CE0-4989-960F-6116E2403D5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA17B717-3CE0-4989-960F-6116E2403D5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA17B717-3CE0-4989-960F-6116E2403D5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7778CD4B-49B8-4AA9-8DA1-65CF87DE1CDF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7778CD4B-49B8-4AA9-8DA1-65CF87DE1CDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7778CD4B-49B8-4AA9-8DA1-65CF87DE1CDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7778CD4B-49B8-4AA9-8DA1-65CF87DE1CDF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44BBACE4-BA60-49D6-807F-7D35D0B99E70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44BBACE4-BA60-49D6-807F-7D35D0B99E70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44BBACE4-BA60-49D6-807F-7D35D0B99E70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44BBACE4-BA60-49D6-807F-7D35D0B99E70}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65A91026-32C1-42C4-9A21-F70A8407CFBC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65A91026-32C1-42C4-9A21-F70A8407CFBC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65A91026-32C1-42C4-9A21-F70A8407CFBC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65A91026-32C1-42C4-9A21-F70A8407CFBC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CA17B717-3CE0-4989-960F-6116E2403D5C} = {3F85EFC5-DBE1-4957-B38C-37BC5505C37B}
+		{7778CD4B-49B8-4AA9-8DA1-65CF87DE1CDF} = {3F85EFC5-DBE1-4957-B38C-37BC5505C37B}
+		{44BBACE4-BA60-49D6-807F-7D35D0B99E70} = {3F85EFC5-DBE1-4957-B38C-37BC5505C37B}
+		{65A91026-32C1-42C4-9A21-F70A8407CFBC} = {3F85EFC5-DBE1-4957-B38C-37BC5505C37B}
+	EndGlobalSection
+EndGlobal
